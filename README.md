@@ -16,6 +16,9 @@
 
 ## Created Projects
 
+- 🤖 **[Workcell](https://github.com/viclafouch/workcell)** - Coding agents that take an issue to a merged pull request, each one in its own sandbox, built on [TanStack AI](https://tanstack.com/ai) (early work)
+- 🪟 **[Multifus](https://www.multifus.app)** - A free multi-account window manager for Dofus Retro, on macOS and Windows, built with Tauri
+- 🧠 **[Skills](https://github.com/viclafouch/skills)** - My Claude Code plugin: the skills behind how I work, from GitHub issues to CSS audits
 - 🍎 **[Estcequecestlasaison](https://www.estcequecestlasaison.fr)** - A website/mobile app that helps users discover which vegetables are currently in season in 🇫🇷.
 - 🎥 **[Petit Meme](https://petit-meme.io)** - All my video memes in one place, open to the public
 - 💶 **[Sponsor Me](https://github.com/viclafouch/sponsor-me)** - A website gathering my sponsorship links for various products
