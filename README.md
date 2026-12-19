@@ -37,10 +37,10 @@
 - 🥼 **[Zoī](https://www.zoi.com/en)** - Website for Zoī, a startup specialized in health checkups
 - 🔐 **[Seald](https://www.seald.io)** - Website for Seald, a startup specialized in cybersecurity
 
-## My skills
+## My current tools
 
 <p align="left">
-  <img width="600" alt="Skills" src="https://github.com/viclafouch/viclafouch/blob/master/img/pack.jpg" />
+  <img width="800" alt="Stickers of my current tools: Claude Code, T3 Code, TanStack, Tailscale, Docker, MCP, React, TypeScript, Oxc, VS Code, Vite, Rust, Tauri, Tailwind, Node.js, shadcn/ui, Base UI, Better Auth, Playwright, Vitest, Zod, Prisma, VoiceInk, Vercel, bunny.net and pnpm" src="./img/tools.webp" />
 </p>
 
 ## GitHub Activity
