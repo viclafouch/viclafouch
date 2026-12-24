@@ -50,7 +50,6 @@ My React components for [MUI](https://mui.com/), maintained since 2022:
 <summary>More projects</summary>
 
 - ⚙️ **[Oxc Config](https://github.com/viclafouch/viclafouch-oxc-config)** - Oxlint and Oxfmt configuration for TypeScript, React, Next.js and React Native
-- ⚙️ **[Eslint Config](https://github.com/viclafouch/eslint-config-viclafouch)** - My Eslint settings for TypeScript, React and Node projects
 - 🎾 **[Pasio Padel Club](https://github.com/viclafouch/pasiopadelclub)** - Modern booking platform for a padel club in Bayonne
 - 📺 **[TwitchTV-PIP-stream](https://github.com/viclafouch/TwitchTV-PIP-stream)** - Enable Picture in Picture for TwitchTV
 - 📚 **[Beautify post](https://github.com/viclafouch/beautify-post)** - Web extension for bold and italic text on LinkedIn
