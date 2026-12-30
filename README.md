@@ -23,7 +23,6 @@
 
 ## AI agents
 
-- 🤖 **[Workcell](https://github.com/viclafouch/workcell)** - Coding agents that take an issue to a merged pull request, each in its own sandbox
 - 🧠 **[Skills](https://github.com/viclafouch/skills)** - My Claude Code plugin: the skills behind how I work, from GitHub issues to CSS audits
 - 🔧 **Contributor** - Fixes merged in [TanStack Intent](https://github.com/TanStack/intent/pulls?q=is%3Apr+author%3Aviclafouch+is%3Amerged) and [Knip](https://github.com/webpro-nl/knip/pull/2442)
 
